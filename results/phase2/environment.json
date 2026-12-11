@@ -1,0 +1,24 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "logical_cpus": 12,
+  "repeats": 5,
+  "weak_rows_per_process": 1554382,
+  "command_args": {
+    "mpiexec": "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.EXE",
+    "mpi_arg": [],
+    "mpi": "build/taxi-mpi.exe",
+    "serial": "build/taxi.exe",
+    "data": "data\\processed",
+    "reference": "results\\reference.csv",
+    "out": "results\\phase2",
+    "plots": "plots\\phase2",
+    "repeats": 5
+  },
+  "timing": "Maximum rank elapsed; excludes input loading and process launch; one warmup; controls excluded",
+  "topology": "See host rows in raw MPI logs",
+  "created_local": "2026-12-11T17:43:59+0200",
+  "cpu_model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+  "physical_cores": 6,
+  "compiler": "g++ (Rev4, Built by MSYS2 project) 16.2.0"
+}

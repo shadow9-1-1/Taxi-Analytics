@@ -1,11 +1,18 @@
 # Taxi Analytics
 
-SW 401 Parallel and Distributed Systems · Phase 1 (complete)· Fall 2026  
+SW 401 Parallel and Distributed Systems · Phases 1 and 2 · Fall 2026
+
 Ahmed Wael and Seif Amr
+
+## Phase 2: MPI
+
+The [Phase 2 guide](reports/PHASE2.md) covers Windows setup, decomposition, timing definitions and reproduction. Run `.\scripts\run_phase2.ps1` to build, validate and measure 1, 2, 4 and 8 MPI processes. The [six-page report](output/pdf/phase-2-report.pdf), [two-minute video](reports/phase-2-demo.mp4), [measurements](results/phase2/summary.csv) and [plots](plots/phase2/) describe a single Windows laptop. See the guide for future multi-node commands.
+
+## Phase 1: OpenMP
 
 How much farther did yellow taxis travel than the straight-line distance between their endpoints in January 2015? This project aggregates metered distance, great-circle distance, trip count and duration by pickup hour. Across 12,435,056 retained trips, the ratio of total metered to total direct distance was 1.383. Static OpenMP reduced full-month compute time from 425.0 ms sequentially to 77.2 ms with eight workers on the test laptop.
 
-[Six-page report](report.pdf) · [Editable report](reports/Phase%201%20Report%20-%20Final.docx) · [Two-minute narrated demo](reports/phase-1-demo.mp4) · [Hourly results](results/reference.csv)
+[Six-page report](Phase%201%20Report.pdf) · [Editable report](reports/Phase%201%20Report%20-%20Final.docx) · [Two-minute narrated demo](reports/phase-1-demo.mp4) · [Hourly results](results/reference.csv)
 
 ## Reproduce the run
 

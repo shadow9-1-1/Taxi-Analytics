@@ -1,0 +1,4 @@
+# Open MPI example: replace hostnames before use; not the measured topology.
+# Both nodes need identical executable, runtime libraries and input paths.
+node-a slots=4
+node-b slots=4
